@@ -18,7 +18,7 @@ that's it now the traffic should pass through your host instead of your laptop. 
 Laptop -> PC (proxy.py) -> router (NAT) -> website 
 and same thing backwards to receive data back to laptop
 
-Important details in the project for future references:
+## Important details in the project for future references:
 - Private vs public network labels on your device determine how much the device trusts the network its on. private network label means that your device trusts the other devices on your same network (home wi-fi), and public network label means that your device is on a public network (café wi-fi) and needs to up its security.
 - In our local proxy we need to set the host (our pc) to be on a private network in order to let windows know that it can trust the other devices and allow for proxy connections to get through.
 - Each device on your wi-fi network are assigned similar local ip's but the last few digits are slightly different in order to uniquely identify that device on the network.
