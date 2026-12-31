@@ -4,21 +4,21 @@ Setting up my own local proxy via proxy.py
 A local proxy is used to pass traffic from a client to a host, both of which are on the same network or same wi-fi (hence making it a local proxy because clients not connected to your network cannot access this proxy)
 
 ## My setup
-Host: PC
-Client: laptop
-proxy: proxy.py
-host/client on same wi-fi
-find your hosts IP using ipconfig in cmd (this is your hostname)
-command to start proxy: python -m proxy --hostname 192.168.0.122 --port 8899 --basic-auth myname:MyStrongPass123 (example command/passwords)
-On the client open Firefox settings and input the post and hostname
-then open a site and Firefox will prompt to input the proxy username and password
-that's it now the traffic should pass through your host instead of your laptop. however since both are on same network (same public IP) it doesnt really matter cause passing traffic through client or host both look same.
+- Host: PC
+- Client: laptop
+- proxy: proxy.py
+- host/client on same wi-fi
+- find your hosts IP using ipconfig in cmd (this is your hostname)
+- command to start proxy: python -m proxy --hostname 192.168.0.122 --port 8899 --basic-auth myname:MyStrongPass123 (example command/passwords)
+- On the client open Firefox settings and input the post and hostname
+- then open a site and Firefox will prompt to input the proxy username and password
+- that's it now the traffic should pass through your host instead of your laptop. however since both are on same network (same public IP) it doesnt really matter cause passing traffic through client or host both look same.
 
 ## Workflow
 Laptop -> PC (proxy.py) -> router (NAT) -> website 
 and same thing backwards to receive data back to laptop
 
-
+<img width="1920" height="1080" alt="host" src="https://github.com/user-attachments/assets/ab8cb34e-2423-4278-95ec-8edde60d322f" />
 
 Important details in the project for future references:
 - Private vs public network labels on your device determine how much the device trusts the network its on. private network label means that your device trusts the other devices on your same network (home wi-fi), and public network label means that your device is on a public network (café wi-fi) and needs to up its security.
